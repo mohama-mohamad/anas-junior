@@ -15,13 +15,13 @@ Tap any card and it grows to fill the screen, as if two hands were holding it up
 👏 Applause for every right answer
 When your child knows the card, swipe up: applause, confetti and a cheer, plus a star. Every 10 stars unlocks a new sticker for the album.
 
-📚 300+ cards in 18 sections
+📚 300+ cards in 19 sections
 • Arabic and English alphabet, a picture for every letter
 • Numbers in Arabic and English, with counting
 • Animals, fruit and vegetables, vehicles, body parts, jobs, clothes, home items
 • Colors and shapes
 • Opposites: big and small, hot and cold…
-• Feelings and seasons
+• Feelings, seasons and the months of the year
 • "Who does what?": a scene and three cards (subject, verb, object) to build a first sentence
 
 🎮 Little games
@@ -45,4 +45,4 @@ Turn the phone sideways to see every card of a section at once, and control ever
 • Parents' settings open only with a long press
 
 ## Release notes 1.0.0
-First release: 300+ cards in 18 sections, Arabic and English speech, games, and parent voice recording.
+First release: 300+ cards in 19 sections, Arabic and English speech, games, and parent voice recording.
