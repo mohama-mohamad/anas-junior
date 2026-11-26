@@ -1,24 +1,24 @@
-# ملاحظات التحديث (What's new) — جاهزة للصق في Play Console
+# ملاحظات التحديث 1.0.2 (What's new) — جاهزة للصق في Play Console
 
 الصق الكتلة كما هي في خانة «ملاحظات الإصدار»؛ Play يوزّع كل لغة على صفحتها.
 
 ```
 <ar>
-• جديد: اللغة الفرنسية! اختر العربية مع الإنجليزية أو مع الفرنسية من إعدادات الأهل.
-• قسم الحروف والأرقام الفرنسية مع صورة لكل حرف.
-• قسمان جديدان: الطعام والشراب، وأشهر السنة.
-• رسوم جديدة لبطاقات «مَن يفعل ماذا؟».
+• أقسام جديدة: أيام الأسبوع، الحشرات، المدرسة، والعائلة مع الأعمام والعمّات والأخوال والخالات وأبنائهم.
+• اللغة الفرنسية: اختر العربية مع الإنجليزية أو مع الفرنسية من إعدادات الأهل.
+• قسما الطعام والشراب وأشهر السنة، ورسوم جديدة لـ«مَن يفعل ماذا؟».
+• حجم أصغر وتنزيل أسرع.
 </ar>
 <en-US>
-• New: French! Pick Arabic with English or with French in the parents' settings.
-• French alphabet and numbers, with a picture for every letter.
-• Two new sections: Food & drinks, and the months of the year.
-• New drawings for the "Who does what?" cards.
+• New sections: Days of the week, Insects, School, and Family with aunts, uncles and cousins.
+• French: pick Arabic with English or with French in the parents' settings.
+• Food & drinks and the months of the year, plus new "Who does what?" drawings.
+• Smaller app, faster download.
 </en-US>
 <fr-FR>
-• Nouveau : le français ! Choisissez l'arabe avec l'anglais ou avec le français dans les réglages des parents.
-• L'alphabet et les chiffres en français, avec une image pour chaque lettre.
-• Deux nouvelles rubriques : la nourriture et les boissons, et les mois de l'année.
-• De nouveaux dessins pour les cartes « Qui fait quoi ? ».
+• Nouvelles rubriques : les jours de la semaine, les insectes, l'école, et la famille avec oncles, tantes et cousins.
+• Le français : choisissez l'arabe avec l'anglais ou avec le français dans les réglages des parents.
+• La nourriture et les boissons, les mois de l'année, et de nouveaux dessins pour « Qui fait quoi ? ».
+• Une application plus légère et plus rapide à télécharger.
 </fr-FR>
 ```

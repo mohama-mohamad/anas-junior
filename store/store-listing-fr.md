@@ -15,13 +15,15 @@ Touchez une carte : elle s'agrandit à l'écran, comme si deux mains la tenaient
 👏 Des applaudissements à chaque bonne réponse
 Quand votre enfant reconnaît la carte, glissez vers le haut : applaudissements, confettis, un mot d'encouragement et une étoile. Toutes les 10 étoiles, un nouvel autocollant rejoint son album.
 
-📚 Plus de 300 cartes dans 20 rubriques
+📚 Plus de 370 cartes dans 24 rubriques
 • L'alphabet arabe, et l'alphabet français ou anglais, avec une image pour chaque lettre
 • Les chiffres en arabe et en français ou en anglais, pour apprendre à compter
 • Les animaux, les fruits et légumes, les transports, le corps, les métiers, les vêtements, la maison
 • Les couleurs et les formes
 • Les contraires : grand et petit, chaud et froid…
-• Les émotions, les saisons et les mois de l'année
+• La famille : parents, frères et sœurs, grands-parents, oncles, tantes et cousins
+• L'école et les insectes
+• Les émotions, les saisons, les jours de la semaine et les mois de l'année
 • La nourriture et les boissons
 • « Qui fait quoi ? » : une scène et trois cartes (sujet, verbe, complément) pour construire une première phrase
 
@@ -49,4 +51,4 @@ Tournez le téléphone à l'horizontale pour voir toutes les cartes d'une rubriq
 • Les réglages des parents s'ouvrent uniquement par un appui long
 
 ## Notes de version 1.0.0
-Première version : plus de 300 cartes dans 20 rubriques, voix en arabe avec le français ou l'anglais, jeux et enregistrement de la voix des parents.
+Première version : plus de 370 cartes dans 24 rubriques, voix en arabe avec le français ou l'anglais, jeux et enregistrement de la voix des parents.
