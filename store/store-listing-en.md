@@ -4,7 +4,7 @@
 Anas Junior: Learning Cards
 
 ## Short description (max 80)
-Flashcards for kids: letters, numbers, animals & colors, with cheers and stars
+Kids flashcards in Arabic with English or French, with speech and cheers
 
 ## Full description
 Colorful learning flashcards for children aged 3–6. Show them on your phone, or on the TV through screen mirroring.
@@ -15,14 +15,18 @@ Tap any card and it grows to fill the screen, as if two hands were holding it up
 👏 Applause for every right answer
 When your child knows the card, swipe up: applause, confetti and a cheer, plus a star. Every 10 stars unlocks a new sticker for the album.
 
-📚 300+ cards in 19 sections
-• Arabic and English alphabet, a picture for every letter
-• Numbers in Arabic and English, with counting
+📚 300+ cards in 20 sections
+• Arabic alphabet plus the English or French alphabet, a picture for every letter
+• Numbers in Arabic and English or French, with counting
 • Animals, fruit and vegetables, vehicles, body parts, jobs, clothes, home items
 • Colors and shapes
 • Opposites: big and small, hot and cold…
 • Feelings, seasons and the months of the year
+• Food and drinks
 • "Who does what?": a scene and three cards (subject, verb, object) to build a first sentence
+
+🌍 Arabic with English or French
+Pick the second language in the parents' settings: its word appears under every card and is spoken clearly, with its own alphabet and numbers sections.
 
 🎮 Little games
 • Guess the picture: the card is revealed bit by bit
@@ -45,4 +49,4 @@ Turn the phone sideways to see every card of a section at once, and control ever
 • Parents' settings open only with a long press
 
 ## Release notes 1.0.0
-First release: 300+ cards in 19 sections, Arabic and English speech, games, and parent voice recording.
+First release: 300+ cards in 20 sections, Arabic speech with English or French, games, and parent voice recording.
